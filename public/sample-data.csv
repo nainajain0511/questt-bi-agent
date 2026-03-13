@@ -1,0 +1,25 @@
+Month,Revenue,Orders,Avg_Order_Value,Region,Product_Category,Refund_Rate
+Jan-2024,142500,890,160.11,North,Electronics,2.1
+Jan-2024,98200,1240,79.19,South,Apparel,3.4
+Jan-2024,67800,430,157.67,East,Home & Garden,1.8
+Jan-2024,54300,670,81.04,West,Apparel,2.9
+Feb-2024,155000,940,164.89,North,Electronics,1.9
+Feb-2024,103400,1310,78.93,South,Apparel,3.1
+Feb-2024,71200,460,154.78,East,Home & Garden,2.0
+Feb-2024,49800,620,80.32,West,Apparel,3.6
+Mar-2024,178000,1050,169.52,North,Electronics,1.7
+Mar-2024,115600,1480,78.11,South,Apparel,2.8
+Mar-2024,82400,530,155.47,East,Home & Garden,1.5
+Mar-2024,61200,740,82.70,West,Apparel,2.7
+Apr-2024,165000,970,170.10,North,Electronics,2.3
+Apr-2024,108900,1350,80.67,South,Apparel,3.0
+Apr-2024,76500,490,156.12,East,Home & Garden,1.9
+Apr-2024,57400,700,82.00,West,Apparel,3.2
+May-2024,192000,1100,174.55,North,Electronics,1.6
+May-2024,122000,1560,78.21,South,Apparel,2.6
+May-2024,89700,570,157.37,East,Home & Garden,1.4
+May-2024,66300,810,81.85,West,Apparel,2.5
+Jun-2024,201000,1180,170.34,North,Electronics,1.5
+Jun-2024,134500,1700,79.12,South,Apparel,2.4
+Jun-2024,95100,600,158.50,East,Home & Garden,1.3
+Jun-2024,72800,880,82.73,West,Apparel,2.3
