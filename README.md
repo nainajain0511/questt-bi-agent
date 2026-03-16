@@ -25,73 +25,6 @@ An enterprise-grade AI Business Intelligence agent built with Claude AI. Upload 
 
 ---
 
-## 🚀 Setup (5 minutes)
-
-### Step 1 — Get your Anthropic API key
-1. Go to [console.anthropic.com](https://console.anthropic.com)
-2. Sign up / log in
-3. Go to **API Keys** → **Create Key**
-4. Copy the key (starts with `sk-ant-...`)
-
-### Step 2 — Install Node.js (if not already)
-Download from [nodejs.org](https://nodejs.org) (LTS version)
-
-### Step 3 — Set up the project
-
-```bash
-# Navigate into project folder
-cd questt-bi-agent
-
-# Install dependencies
-npm install
-
-# Create your environment file
-cp .env.local.example .env.local
-```
-
-Now open `.env.local` and replace `your_api_key_here` with your actual Anthropic API key:
-```
-ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxx
-```
-
-### Step 4 — Run locally
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) — upload the `public/sample-data.csv` to test!
-
----
-
-## 🌐 Deploy to Vercel (get a live link)
-
-### Step 1 — Push to GitHub
-```bash
-git init
-git add .
-git commit -m "Questt BI Agent"
-```
-
-Create a new repo on [github.com](https://github.com/new), then:
-```bash
-git remote add origin https://github.com/YOUR_USERNAME/questt-bi-agent.git
-git push -u origin main
-```
-
-### Step 2 — Deploy on Vercel
-1. Go to [vercel.com](https://vercel.com) and sign up (free)
-2. Click **Add New Project**
-3. Import your GitHub repo
-4. Under **Environment Variables**, add:
-   - Key: `ANTHROPIC_API_KEY`
-   - Value: your API key (`sk-ant-...`)
-5. Click **Deploy**
-
-That's it — you'll get a live URL like `https://questt-bi-agent.vercel.app`
-
----
-
 ## 📁 Project Structure
 
 ```
@@ -115,8 +48,3 @@ questt-bi-agent/
 
 ---
 
-## 🧪 Testing
-
-Use the included `public/sample-data.csv` (retail sales data across 4 regions, 6 months) to test the full pipeline.
-
-You can also try any real CSV — sales reports, financial data, survey results, inventory, etc.
